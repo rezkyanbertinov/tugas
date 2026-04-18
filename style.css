@@ -1,0 +1,57 @@
+/* Konfigurasi Dasar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('pexels-udatommo-19549651.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 90vh;
+}
+
+/* Hover Efek Gambar */
+.img-hover {
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.img-hover:hover {
+    transform: scale(1.03);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.175) !important;
+}
+
+/* Footer & Social Icons */
+.icon-social {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icon-social:hover {
+    color: #0d6efd;
+    transform: translateY(-5px);
+}
+
+/* Navbar Custom */
+.navbar {
+    backdrop-filter: blur(10px);
+    background-color: rgba(33, 37, 41, 0.95) !important;
+}
+
+/* Accordion Custom */
+.accordion-button:not(.collapsed) {
+    background-color: #f8f9fa;
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.btn-primary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
